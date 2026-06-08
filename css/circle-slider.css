@@ -1,0 +1,146 @@
+.innovate_section .slider_left {
+    position: relative;
+    max-width: 40rem;
+    height: 26.625rem;
+    margin: 0 auto;
+    overflow: hidden;
+}
+
+.innovate_section .slide {
+    position: absolute;
+    top: 0;
+    width: 100%;
+    height: 26.625rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: transform 1s;
+}
+
+.innovate_section .slide>img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.innovate_section button {
+    background: none;
+    border: none;
+}
+
+.innovate_section button .fas {
+    color: rgba(255, 255, 255, .5);
+}
+
+.innovate_section .btn-slide {
+    position: absolute;
+    top: 50%;
+    z-index: 10;
+    height: 5.5rem;
+    width: 5.5rem;
+    cursor: pointer;
+}
+
+.innovate_section .prev {
+    left: 3rem;
+    transform: translate(-50%, -50%);
+}
+
+.innovate_section .next {
+    right: 3rem;
+    transform: translate(50%, -50%);
+}
+
+.innovate_section .dots-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    height: 100%;
+}
+
+.innovate_section .dot {
+    width: 25px;
+    height: 5px;
+    margin: 15px 5px;
+    border-radius: .5rem;
+    background: rgba(39, 39, 39, .5);
+    cursor: pointer;
+}
+
+.innovate_section .dot.active {
+    background: #272727;
+}
+
+.innovate_section .slider_box_row {
+    display: flex;
+    flex-direction: row;
+    gap: 50px;
+}
+
+.innovate_section .slider_box_left {
+    width: 100%;
+}
+
+.innovate_section .slider_box_right {
+    width: 100%;
+}
+
+.innovate_section .slider_box_right {
+    width: 100%;
+    background: #0000;
+    border-radius: 61%;
+    position: relative;
+    display: inline;
+}
+
+.innovate_section .slider_box_right::before {
+    content: '';
+    width: 500px;
+    height: 500px;
+    border-radius: 59%;
+    background: #fff0;
+    position: absolute;
+    top: 0;
+    right: -156px;
+    border: solid 2px #d2d2d2;
+}
+
+.innovate_section .slider_box_right .dot {
+    width: 150px;
+    height: 150px;
+    overflow: hidden;
+    transform: scale(1);
+    transition: all 0.5s;
+}
+
+.innovate_section .slider_box_right .dot.active {
+    transform: scale(1.5);
+}
+
+.innovate_section .slider_box_right .dot1 {
+    position: absolute;
+    top: -54px;
+    border-radius: 50%;
+    right: 91px;
+}
+
+.innovate_section .slider_box_right .dot2 {
+    position: absolute;
+    top: 35%;
+    border-radius: 50%;
+    right: 250px;
+}
+
+.innovate_section .slider_box_right .dot3 {
+    position: absolute;
+    top: auto;
+    bottom: 12px;
+    border-radius: 50%;
+    right: 115px;
+}
+
+.innovate_section .slider_box_right .dot img {
+    width: 100%;
+    pointer-events: none;
+}
